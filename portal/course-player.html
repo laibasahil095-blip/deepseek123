@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سبق پلیئر | جامعہ انوار العلوم</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/portal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .player-content {
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 20px;
+        }
+
+        .video-player-box {
+            background: black;
+            border-radius: 12px;
+            overflow: hidden;
+            aspect-ratio: 16/9;
+            position: relative;
+        }
+
+        .playlist-box {
+            background: white;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            height: fit-content;
+        }
+
+        .playlist-item {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+            display: flex;
+            gap: 10px;
+            transition: 0.3s;
+        }
+
+        .playlist-item:hover,
+        .playlist-item.active {
+            background: var(--bg-light);
+            border-right: 4px solid var(--primary-color);
+        }
+
+        .lesson-info {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 20px;
+            box-shadow: var(--shadow);
+        }
+    </style>
+</head>
+
+<body class="portal-body">
+
+    <div class="portal-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3>طالبہ پورٹل</h3>
+            </div>
+            <nav class="sidebar-menu">
+                <ul>
+                    <li><a href="dashboard.html"><i class="fas fa-th-large"></i> ڈیش بورڈ</a></li>
+                    <li><a href="courses.html" class="active"><i class="fas fa-book"></i> میرے کورسز</a></li>
+                    <li><a href="assignments.html"><i class="fas fa-file-alt"></i> اسائنمنٹس</a></li>
+                    <li><a href="quizzes.html"><i class="fas fa-question-circle"></i> کوئز</a></li>
+                    <li style="margin-top: 50px;"><a href="../index.html"><i class="fas fa-sign-out-alt"></i> لاگ
+                            آؤٹ</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="dashboard-header">
+                <div>
+                    <h2 style="color: var(--primary-color);">تفسیر القرآن - سبق نمبر 5</h2>
+                </div>
+                <a href="dashboard.html" class="btn btn-primary btn-sm">ڈیش بورڈ پر واپس جائیں</a>
+            </header>
+
+            <div class="player-content">
+                <div>
+                    <div class="video-player-box">
+                        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                            title="Lesson Video" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="lesson-info">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+                            <h3>سورہ البقرہ - آیات 1 سے 10 تک</h3>
+                            <button class="btn btn-gold btn-sm"><i class="fas fa-check"></i> مکمل نشان زد کریں</button>
+                        </div>
+                        <p>آج کے سبق میں ہم سورہ البقرہ کی ابتدائی آیات کا ترجمہ اور ان کی مختصر تفسیر پڑھیں گے۔</p>
+
+                        <div style="margin-top: 30px; display: flex; gap: 15px;">
+                            <a href="#" class="btn btn-primary"><i class="fas fa-download"></i> نوٹس ڈاون لوڈ کریں
+                                (PDF)</a>
+                            <a href="#" class="btn btn-gold"><i class="fas fa-comments"></i> اساتذہ سے سوال پوچھیں</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="playlist-box">
+                    <div
+                        style="padding: 15px; background: var(--primary-color); color: white; border-radius: 12px 12px 0 0;">
+                        <h4>فہرست اسباق</h4>
+                    </div>
+                    <div class="playlist-item active">
+                        <i class="fas fa-play-circle"></i>
+                        <div>
+                            <strong>سبق 1: مقدمہ</strong>
+                            <p style="font-size: 0.8rem; color: var(--text-muted);">مدت: 15 منٹ</p>
+                        </div>
+                    </div>
+                    <div class="playlist-item">
+                        <i class="fas fa-play-circle"></i>
+                        <div>
+                            <strong>سبق 2: سورہ الفاتحہ</strong>
+                            <p style="font-size: 0.8rem; color: var(--text-muted);">مدت: 20 منٹ</p>
+                        </div>
+                    </div>
+                    <div class="playlist-item">
+                        <i class="fas fa-lock"></i>
+                        <div>
+                            <strong>سبق 3: سورہ البقرہ (حصہ اول)</strong>
+                            <p style="font-size: 0.8rem; color: var(--text-muted);">مدت: 25 منٹ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

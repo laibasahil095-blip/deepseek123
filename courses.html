@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ہمارے کورسز | جامعہ انوار العلوم قاسمیہ للبنات</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .filter-btns {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 10px 20px;
+            border: 2px solid var(--primary-color);
+            background: transparent;
+            color: var(--primary-color);
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .course-meta {
+            display: flex;
+            justify-content: space-between;
+            border-top: 1px solid #eee;
+            margin-top: 20px;
+            padding-top: 15px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo-placeholder.png" alt="جامعہ انوار العلوم">
+                </a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">ہوم</a></li>
+                    <li><a href="about.html">تعارف</a></li>
+                    <li><a href="courses.html">کورسز</a></li>
+                    <li><a href="faculty.html">اساتذہ</a></li>
+                    <li><a href="gallery.html">گیلری</a></li>
+                    <li><a href="contact.html">رابطہ</a></li>
+                </ul>
+            </nav>
+            <div class="nav-btns">
+                <a href="admissions.html" class="btn btn-primary">داخلہ لیں</a>
+                <a href="portal/login.html" class="btn btn-gold">پورٹل لاگ ان</a>
+            </div>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-title"
+        style="background: var(--primary-color); color: white; padding: 60px 0; text-align: center;">
+        <div class="container">
+            <h1>ہمارے کورسز</h1>
+            <p>علمِ دین کی پیاس بجھانے کے لیے بہترین رہنمائی</p>
+        </div>
+    </section>
+
+    <!-- Courses List -->
+    <section class="courses-list" style="padding: 80px 0;">
+        <div class="container">
+
+            <div class="filter-btns">
+                <button class="filter-btn active">تمام کورسز</button>
+                <button class="filter-btn">قرآن و تفسیر</button>
+                <button class="filter-btn">حدیث و فقہ</button>
+                <button class="filter-btn">عربی زبان</button>
+                <button class="filter-btn">آن لائن کورسز</button>
+            </div>
+
+            <div class="grid">
+                <!-- Course Item -->
+                <div class="card" data-aos="fade-up">
+                    <div class="card-img">
+                        <img src="images/course-1.jpg" alt="تفسیر القرآن">
+                    </div>
+                    <div class="card-body">
+                        <h3>تفسیر القرآن (مکمل)</h3>
+                        <p>قرآن مجید کے مطالب اور عصری مسائل کا حل کلام الہٰہی کی روشنی میں۔</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 2 سال</span>
+                            <span><i class="far fa-user"></i> لیول: ایڈوانس</span>
+                        </div>
+                        <a href="admissions.html" class="btn btn-primary"
+                            style="width: 100%; text-align: center; margin-top: 20px;">داخلہ لیں</a>
+                    </div>
+                </div>
+
+                <div class="card" data-aos="fade-up">
+                    <div class="card-img">
+                        <img src="images/course-4.jpg" alt="تجوید القرآن">
+                    </div>
+                    <div class="card-body">
+                        <h3>علمِ تجوید و قرأت</h3>
+                        <p>قرآن پاک کی درست مخارج اور ترتیل کے ساتھ تلاوت سیکھنے کا بہترین موقع۔</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 6 ماہ</span>
+                            <span><i class="far fa-user"></i> لیول: ابتدائی</span>
+                        </div>
+                        <a href="admissions.html" class="btn btn-primary"
+                            style="width: 100%; text-align: center; margin-top: 20px;">داخلہ لیں</a>
+                    </div>
+                </div>
+
+                <div class="card" data-aos="fade-up">
+                    <div class="card-img">
+                        <img src="images/course-2.jpg" alt="حدیث">
+                    </div>
+                    <div class="card-body">
+                        <h3>عالمہ کورس (حدیث و فقہ)</h3>
+                        <p>اسلامی علوم کا مستند اور جامع نصاب، جو خواتین کو علمی میدان میں ممتاز بناتا ہے۔</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 5 سال</span>
+                            <span><i class="far fa-user"></i> لیول: عالمہ</span>
+                        </div>
+                        <a href="admissions.html" class="btn btn-primary"
+                            style="width: 100%; text-align: center; margin-top: 20px;">داخلہ لیں</a>
+                    </div>
+                </div>
+
+                <div class="card" data-aos="fade-up">
+                    <div class="card-img">
+                        <img src="images/course-5.jpg" alt="عربی زبان">
+                    </div>
+                    <div class="card-body">
+                        <h3>عربی زبان و ادب</h3>
+                        <p>عربی بول چال اور کتبِ دینیہ کو سمجھنے کے لیے زبان دانی کا خصوصی کورس۔</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 1 سال</span>
+                            <span><i class="far fa-user"></i> لیول: انٹرمیڈیٹ</span>
+                        </div>
+                        <a href="admissions.html" class="btn btn-primary"
+                            style="width: 100%; text-align: center; margin-top: 20px;">داخلہ لیں</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>جامعہ انوار العلوم</h3>
+                    <p>جامعہ انوار العلوم قاسمیہ للبنات ایک دینی تعلیم گاہ ہے جہاں لڑکیوں کو قرآن و حدیث، تفسیر، فقہ اور
+                        عربی زبان کی اعلیٰ تعلیم دی جاتی ہے۔</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>فوری لنکس</h3>
+                    <ul>
+                        <li><a href="index.html">ہوم</a></li>
+                        <li><a href="about.html">ہمارا تعارف</a></li>
+                        <li><a href="courses.html">کورسز</a></li>
+                        <li><a href="admissions.html">داخلہ فارم</a></li>
+                        <li><a href="donate.html">عطیات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>رابطہ کریں</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> مین روڈ، نزد مسجد بلال، کراچی</li>
+                        <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+                        <li><i class="fas fa-envelope"></i> info@jamiaanwar.edu.pk</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>تمام جملہ حقوق محفوظ ہیں۔ &copy; 2026 جامعہ انوار العلوم قاسمیہ للبنات</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('aos-animate');
+                }
+            });
+        }, observerOptions);
+        document.querySelectorAll('[data-aos]').forEach(el => observer.observe(el));
+    </script>
+</body>
+
+</html>

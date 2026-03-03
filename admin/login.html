@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ایڈمن لاگ ان | جامعہ انوار العلوم</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .admin-auth {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #2c3e50;
+        }
+
+        .admin-box {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            width: 400px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="admin-auth">
+        <div class="admin-box">
+            <h2 style="margin-bottom: 20px;">ایڈمن کنٹرول پینل</h2>
+            <form id="adminForm">
+                <input type="text" class="form-control" placeholder="ایڈمن آئی ڈی" style="margin-bottom: 15px;"
+                    value="admin">
+                <input type="password" class="form-control" placeholder="پاس ورڈ" style="margin-bottom: 20px;"
+                    value="password123">
+                <button type="submit" class="btn btn-primary" style="width: 100%;">لاگ ان</button>
+            </form>
+            <p style="margin-top: 20px; font-size: 0.8rem; color: #999;">صرف بااختیار افراد کے لیے</p>
+        </div>
+    </div>
+    <script>
+        document.getElementById('adminForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('ایڈمن ڈیش بورڈ ابھی ڈویلپمنٹ کے مرحلے میں ہے۔');
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پورٹل لاگ ان | طالبات کے لیے</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/portal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="portal-body">
+
+    <div class="auth-container">
+        <div class="auth-box">
+            <img src="../images/logo-placeholder.png" alt="Logo" style="height: 80px; margin-bottom: 20px;">
+            <h2 style="color: var(--primary-color);">طالبات پورٹل لاگ ان</h2>
+            <p style="margin-bottom: 30px; color: var(--text-muted);">خوش آمدید! براہ کرم اپنی معلومات درج کریں</p>
+
+            <form id="loginForm">
+                <div style="text-align: right; margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 5px; font-weight: 600;">ای میل یا فون نمبر</label>
+                    <input type="text" class="form-control" placeholder="درج کریں" required>
+                </div>
+                <div style="text-align: right; margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 5px; font-weight: 600;">پاس ورڈ</label>
+                    <input type="password" class="form-control" placeholder="پاس ورڈ لکھیں" required>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px;">
+                    <label style="display: flex; align-items: center; gap: 5px; font-size: 0.9rem;">
+                        <input type="checkbox"> یاد رکھیں
+                    </label>
+                    <a href="#" style="font-size: 0.9rem; color: var(--primary-color);">پاس ورڈ بھول گئے؟</a>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: 8px;">لاگ ان
+                    کریں</button>
+            </form>
+
+            <p style="margin-top: 25px; font-size: 0.9rem;">اکاؤنٹ نہیں ہے؟ <a href="register.html"
+                    style="color: var(--secondary-color); font-weight: bold;">ابھی رجسٹر کریں</a></p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            // Simple simulation
+            window.location.href = 'dashboard.html';
+        });
+    </script>
+</body>
+
+</html>

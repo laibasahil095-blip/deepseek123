@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عطیات | جامعہ انوار العلوم قاسمیہ للبنات</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .donation-card {
+            background: white;
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            border-top: 10px solid var(--secondary-color);
+        }
+
+        .amount-btn {
+            padding: 15px;
+            border: 2px solid #eee;
+            border-radius: 8px;
+            cursor: pointer;
+            text-align: center;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .amount-btn:hover,
+        .amount-btn.active {
+            border-color: var(--primary-color);
+            background: var(--bg-light);
+            color: var(--primary-color);
+        }
+
+        .payment-method {
+            padding: 20px;
+            background: var(--bg-white);
+            border-radius: 12px;
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo-placeholder.png" alt="جامعہ انوار العلوم">
+                </a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">ہوم</a></li>
+                    <li><a href="about.html">تعارف</a></li>
+                    <li><a href="courses.html">کورسز</a></li>
+                    <li><a href="faculty.html">اساتذہ</a></li>
+                    <li><a href="gallery.html">گیلری</a></li>
+                    <li><a href="contact.html">رابطہ</a></li>
+                </ul>
+            </nav>
+            <div class="nav-btns">
+                <a href="admissions.html" class="btn btn-primary">داخلہ لیں</a>
+                <a href="portal/login.html" class="btn btn-gold">پورٹل لاگ ان</a>
+            </div>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-title"
+        style="background: var(--primary-color); color: white; padding: 60px 0; text-align: center;">
+        <div class="container">
+            <h1>مالی تعاون اور عطیات</h1>
+            <p>آپ کا صدقہ و عطیہ طالبات کی تعلیم میں مددگار ہو سکتا ہے</p>
+        </div>
+    </section>
+
+    <section style="padding: 80px 0;">
+        <div class="container">
+            <div class="grid" style="grid-template-columns: 1fr 1fr; align-items: center; gap: 50px;">
+                <div>
+                    <h2>خیر کے کام میں حصہ لیں</h2>
+                    <p style="margin: 20px 0; font-size: 1.1rem;">جامعہ انوار العلوم قاسمیہ للبنات ایک غیر منافع بخش
+                        ادارہ ہے جو مستحق اور ذہین طالبات کو مفت دینی تعلیم فراہم کرتا ہے۔ آپ کے دیئے گئے عطیات، زکوٰۃ
+                        اور صدقات ان طالبات کے روشن مستقبل کی ضمانت ہیں۔</p>
+                    <ul style="margin-right: 20px;">
+                        <li><i class="fas fa-check-circle" style="color: var(--secondary-color);"></i> طالبات کے تعلیمی
+                            اخراجات</li>
+                        <li><i class="fas fa-check-circle" style="color: var(--secondary-color);"></i> ہاسٹل اور خوراک
+                            کی فراہمی</li>
+                        <li><i class="fas fa-check-circle" style="color: var(--secondary-color);"></i> پراجیکٹس اور
+                            تعمیراتی کام</li>
+                    </ul>
+                </div>
+
+                <div class="donation-card" data-aos="fade-right">
+                    <h3>آن لائن عطیہ کریں</h3>
+                    <div style="margin-top: 30px;">
+                        <label>رقم منتخب کریں</label>
+                        <div class="grid" style="grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-top: 10px;">
+                            <div class="amount-btn">500 روپئے</div>
+                            <div class="amount-btn active">1000 روپئے</div>
+                            <div class="amount-btn">5000 روپئے</div>
+                        </div>
+                        <input type="number" class="form-control" placeholder="دیگر رقم درج کریں"
+                            style="margin-top: 15px;">
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <label>ادائیگی کا طریقہ</label>
+                        <div class="payment-method">
+                            <i class="fas fa-university" style="font-size: 2rem; color: var(--primary-color);"></i>
+                            <div>
+                                <strong>بینک ٹرانسفر</strong>
+                                <p style="font-size: 0.9rem;">HBZ 1234567890 (جامعہ انوار العلوم)</p>
+                            </div>
+                        </div>
+                        <div class="payment-method">
+                            <i class="fas fa-mobile-alt" style="font-size: 2rem; color: #e11f26;"></i>
+                            <div>
+                                <strong>ایزی پیسہ / جاز کیش</strong>
+                                <p style="font-size: 0.9rem;">0300-1234567</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 30px;">ابھی عطیہ دیں</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

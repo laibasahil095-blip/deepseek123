@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طالبہ ڈیش بورڈ | جامعہ انوار العلوم</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/portal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="portal-body">
+
+    <div class="portal-wrapper">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3>طالبہ پورٹل</h3>
+            </div>
+            <nav class="sidebar-menu">
+                <ul>
+                    <li><a href="dashboard.html" class="active"><i class="fas fa-th-large"></i> ڈیش بورڈ</a></li>
+                    <li><a href="courses.html"><i class="fas fa-book"></i> میرے کورسز</a></li>
+                    <li><a href="assignments.html"><i class="fas fa-file-alt"></i> اسائنمنٹس</a></li>
+                    <li><a href="quizzes.html"><i class="fas fa-question-circle"></i> کوئز</a></li>
+                    <li><a href="profile.html"><i class="fas fa-user"></i> پروفائل</a></li>
+                    <li style="margin-top: 50px;"><a href="../index.html" style="color: #ffb3b3;"><i
+                                class="fas fa-sign-out-alt"></i> لاگ آؤٹ</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="dashboard-header">
+                <div>
+                    <h2 style="color: var(--primary-color);">میرا ڈیش بورڈ</h2>
+                </div>
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <i class="far fa-bell" style="font-size: 1.2rem; cursor: pointer;"></i>
+                    <div
+                        style="display: flex; align-items: center; gap: 10px; border-right: 1px solid #eee; padding-right: 15px;">
+                        <span>فاطمہ احمد</span>
+                        <img src="../images/student-avatar.jpg" alt="Avatar"
+                            style="width: 40px; height: 40px; border-radius: 50%;">
+                    </div>
+                </div>
+            </header>
+
+            <div class="welcome-box">
+                <h1>السلام علیکم، فاطمہ احمد!</h1>
+                <p>خوش آمدید، آج آپ کے لیے 2 نئے سبق موجود ہیں۔</p>
+                <a href="course-player.html" class="btn btn-gold" style="margin-top: 20px;">تعلیم جاری رکھیں</a>
+            </div>
+
+            <div class="grid" style="grid-template-columns: 2fr 1fr;">
+                <!-- Enrolled Courses -->
+                <div>
+                    <h3 style="margin-bottom: 20px;">زیرِ تعلیم کورسز</h3>
+                    <div class="course-progress-card">
+                        <img src="../images/course-1.jpg"
+                            style="width: 80px; height: 60px; border-radius: 8px; object-fit: cover;">
+                        <div style="flex: 2;">
+                            <h4 style="margin-bottom: 5px;">تفسیر القرآن - پارہ 1</h4>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" style="width: 65%;"></div>
+                            </div>
+                        </div>
+                        <div style="text-align: left;">
+                            <strong>65%</strong>
+                        </div>
+                        <a href="course-player.html" class="btn btn-primary btn-sm"><i class="fas fa-play"></i></a>
+                    </div>
+
+                    <div class="course-progress-card">
+                        <img src="../images/course-4.jpg"
+                            style="width: 80px; height: 60px; border-radius: 8px; object-fit: cover;">
+                        <div style="flex: 2;">
+                            <h4 style="margin-bottom: 5px;">تجوید و قرأت</h4>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" style="width: 30%;"></div>
+                            </div>
+                        </div>
+                        <div style="text-align: left;">
+                            <strong>30%</strong>
+                        </div>
+                        <a href="course-player.html" class="btn btn-primary btn-sm"><i class="fas fa-play"></i></a>
+                    </div>
+                </div>
+
+                <!-- Notices -->
+                <div>
+                    <h3 style="margin-bottom: 20px;">اہم اعلانات</h3>
+                    <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: var(--shadow);">
+                        <div style="border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 15px;">
+                            <span style="font-size: 0.8rem; color: var(--secondary-color);">28 فروری، 2026</span>
+                            <h5 style="margin: 5px 0;">سمسٹر امتحانات کا شیڈول جاری</h5>
+                        </div>
+                        <div style="border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 15px;">
+                            <span style="font-size: 0.8rem; color: var(--secondary-color);">25 فروری، 2026</span>
+                            <h5 style="margin: 5px 0;">نئی لائبریری تک رسائی ممکن</h5>
+                        </div>
+                        <a href="#" style="color: var(--primary-color); font-weight: bold; font-size: 0.9rem;">تمام
+                            اعلانات دیکھیں</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
